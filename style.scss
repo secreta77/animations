@@ -99,19 +99,19 @@
 .circle11 {
   width: 14px;
   height: 14px;
-  background-color: #b5b5b5;
+  background-color: gray;
 }
 
 .circle22 {
   width: 20px;
   height: 20px;
-  background-color: #3a86ff;
+  background-color: blue;
 }
 
 .circle33 {
   width: 16px;
   height: 16px;
-  background-color: #d62828;
+  background-color: red;
 }
 
 @keyframes orbit-rotate {
@@ -190,7 +190,7 @@
 
 .card {
   width: 280px;
-  background-color: #ffffff;
+  background-color: white;
   border-radius: 12px;
   overflow: hidden;
   cursor: pointer;
@@ -303,7 +303,7 @@
   width: 6px;
   height: 65px;
   margin-left: -3px;
-  background-color: #ffcc33;
+  background-color: yellow;
   animation-duration: 3000s;
 }
 
